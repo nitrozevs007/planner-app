@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My Planner</string>
+    <style name="PlannerTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#36765B</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#F9F8F5</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="PlannerSheetMotion">
+        <item name="android:windowEnterAnimation">@anim/planner_sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/planner_sheet_out</item>
+    </style>
+</resources>
